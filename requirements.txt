@@ -1,0 +1,14 @@
+streamlit
+spacy
+nltk
+wordsegment
+scikit-learn
+pandas
+altair
+plotly
+wordcloud
+matplotlib
+
+# pip install -r requirements.txt
+# python -m spacy download en_core_web_sm
+# pip install -U sentence-transformers
